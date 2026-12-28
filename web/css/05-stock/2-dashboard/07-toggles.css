@@ -1,0 +1,5 @@
+/* Toggles */
+body.dashboardDocument .MuiSwitch-track { background: var(--ja-border-strong); opacity: 1; }
+body.dashboardDocument .MuiSwitch-switchBase.Mui-checked + .MuiSwitch-track { background: var(--ja-success); opacity: 1; }
+body.dashboardDocument .MuiSwitch-thumb { background: var(--ja-text); }
+body.dashboardDocument .emby-checkbox:checked + span + .checkboxOutline { background: var(--ja-success); border-color: var(--ja-success); }

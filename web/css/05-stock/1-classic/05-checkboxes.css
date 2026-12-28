@@ -1,0 +1,10 @@
+/* checkboxes + switches */
+body.ja-shell:not(.ja-custom) .emby-checkbox+span::before,body.ja-shell:not(.ja-custom) .emby-checkbox-label .checkboxIcon{border:1px solid var(--ja-strong)!important;background:var(--ja-raised)!important;border-radius:4px}
+body.ja-shell:not(.ja-custom) .emby-checkbox:checked+span::before{background:var(--ja-text)!important;border-color:var(--ja-text)!important}
+body.ja-shell:not(.ja-custom) .emby-checkbox:checked+span+span::after,body.ja-shell:not(.ja-custom) .checkboxIcon-checked{color:#000!important}
+body.ja-shell:not(.ja-custom) .MuiCheckbox-root,body.ja-shell:not(.ja-custom) .MuiRadio-root{color:var(--ja-muted)}
+body.ja-shell:not(.ja-custom) .MuiCheckbox-root.Mui-checked,body.ja-shell:not(.ja-custom) .MuiRadio-root.Mui-checked{color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .MuiSwitch-track{background:var(--ja-strong)!important;opacity:1}
+body.ja-shell:not(.ja-custom) .MuiSwitch-thumb{background:var(--ja-text2)}
+body.ja-shell:not(.ja-custom) .Mui-checked+.MuiSwitch-track{background:var(--ja-text)!important}
+body.ja-shell:not(.ja-custom) .Mui-checked .MuiSwitch-thumb{background:#000}

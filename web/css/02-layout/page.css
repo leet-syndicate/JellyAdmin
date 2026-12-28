@@ -1,0 +1,14 @@
+/* page components */
+.ja-page{padding:24px 48px 64px;max-width:1400px;box-sizing:border-box}
+.ja-page.ja-with-rail{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:24px;max-width:none}
+.ja-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:24px}
+.ja-title{font-size:28px;line-height:35px;font-weight:700;margin:0}
+.ja-subtitle{font-size:12px;line-height:17px;color:var(--ja-text2);margin:2px 0 0}
+.ja-actions{display:flex;gap:8px}
+
+@media (max-width:800px){
+  /* pages: one column */
+  .ja-page{padding:16px 14px 40px}
+  .ja-page.ja-with-rail{display:block}
+  .ja-head,.ja-actions{flex-wrap:wrap}
+}

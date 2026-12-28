@@ -1,0 +1,5 @@
+/* tab bars on stock user pages: no blue accent */
+body.ja-shell:not(.ja-custom) .MuiTabs-root{background:transparent!important}
+body.ja-shell:not(.ja-custom) .MuiTab-root.Mui-selected,body.ja-shell:not(.ja-custom) .Mui-selected.MuiTab-root{background:var(--ja-raised)!important;color:var(--ja-text)!important;border-radius:6px}
+body.ja-shell:not(.ja-custom) .MuiButtonGroup-root .MuiButton-root{border-radius:0!important}
+body.ja-shell:not(.ja-custom) .page .content-primary,body.ja-shell:not(.ja-custom) .pluginConfigurationPage>div{padding-top:24px}

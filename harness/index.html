@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+window.ApiClient = { getUrl: (p) => '/' + p.replace(/^\//, ''), accessToken: () => 't', getCurrentUser: () => Promise.resolve({ Name: 'lennox' }), getCurrentUserId: () => 'u', deviceId: () => 'a' };
+</script>
+<script>
+// load the same files the middleware injects, in the same order
+(function(){ var xhr=new XMLHttpRequest(); xhr.open('GET','/pages.json',false); xhr.send(); var f=JSON.parse(xhr.responseText);
+ function css(h){document.write('<link rel="stylesheet" href="/JellyAdmin/'+h+'">');} function js(s){document.write('<script src="/JellyAdmin/'+s+'"><\/script>');}
+ f.filter(x=>x.startsWith('css/')&&x.endsWith('.css')).forEach(css); js('core.js'); f.filter(x=>x.startsWith('pages/')&&x.endsWith('.js')).forEach(js); })();
+</script></head>
+<body class="dashboardDocument"><div id="reactRoot"><header class="MuiAppBar-root">stock bar</header><main>stock content</main></div><img src="/slow.gif" width="1" height="1" style="position:fixed;opacity:0"><script>
+if (location.search.includes('audit')) {
+  const routes = ['/dashboard','/dashboard/settings','/dashboard/branding','/dashboard/users','/dashboard/libraries','/dashboard/libraries/display','/dashboard/libraries/metadata','/dashboard/libraries/nfo','/dashboard/playback/transcoding','/dashboard/playback/resume','/dashboard/playback/streaming','/dashboard/playback/trickplay','/dashboard/devices','/dashboard/activity','/dashboard/livetv','/dashboard/livetv/recordings','/dashboard/plugins','/dashboard/introskipper','/dashboard/serversync','/dashboard/networking','/dashboard/keys','/dashboard/backups','/dashboard/logs','/dashboard/tasks'];
+  const out = [], errs = [];
+  window.addEventListener('error', (e) => errs.push(e.message + ' @' + (e.filename||'').split('/').pop() + ':' + e.lineno));
+  window.addEventListener('unhandledrejection', (e) => errs.push('rejection: ' + (e.reason && e.reason.message)));
+  (async () => {
+    await new Promise((r) => setTimeout(r, 500));
+    for (const r of routes) {
+      errs.length = 0; location.hash = '#' + r; await new Promise((x) => setTimeout(x, 1200));
+      const c = document.querySelector('.ja-content');
+      out.push({ r, custom: document.body.classList.contains('ja-custom'), len: c.innerText.length, err: (c.querySelector('.ja-error') || {}).innerText, errs: errs.slice() });
+    }
+    fetch('/report', { method: 'POST', body: JSON.stringify(out, null, 1) });
+  })();
+}
+</script></body></html>

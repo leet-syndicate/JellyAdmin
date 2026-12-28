@@ -1,0 +1,3 @@
+/* Tables */
+body.dashboardDocument .MuiTableCell-root { border-bottom: 1px solid var(--ja-border); font-size: 12px; color: var(--ja-text); }
+body.dashboardDocument .MuiTableCell-head { color: var(--ja-muted); font-size: 10px; letter-spacing: 0.8px; text-transform: uppercase; }

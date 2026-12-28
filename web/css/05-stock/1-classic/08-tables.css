@@ -1,0 +1,4 @@
+/* tables */
+body.ja-shell:not(.ja-custom) .MuiTableCell-root{border-bottom:1px solid var(--ja-border);color:var(--ja-text);font:12px var(--ja-font)}
+body.ja-shell:not(.ja-custom) .MuiTableCell-head{font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:var(--ja-muted)}
+body.ja-shell:not(.ja-custom) .MuiTableRow-root:hover{background:var(--ja-raised)}

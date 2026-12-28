@@ -1,0 +1,15 @@
+/* plugin config pages */
+body.ja-shell:not(.ja-custom) .pluginConfigurationPage{color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .pluginConfigurationPage a:not(.emby-button){color:var(--ja-info)}
+body.ja-shell:not(.ja-custom) .pluginConfigurationPage .emby-button:not(.raised):not(.button-submit){color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .skip-link,body.ja-shell:not(.ja-custom) a[href="#main"]{position:absolute;left:-9999px}
+body.ja-shell:not(.ja-custom) .verticalSection,body.ja-shell:not(.ja-custom) .readOnlyContent{max-width:1100px}
+body.ja-shell:not(.ja-custom) fieldset{border:1px solid var(--ja-border);border-radius:10px;padding:16px;margin:0 0 16px}
+body.ja-shell:not(.ja-custom) legend{color:var(--ja-text2);font-size:11px;padding:0 6px}
+body.ja-shell:not(.ja-custom) .emby-checkbox-label,body.ja-shell:not(.ja-custom) .checkboxLabel{color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .emby-collapsible-button,body.ja-shell:not(.ja-custom) .collapsible-button{color:var(--ja-text);border-color:var(--ja-border)}
+body.ja-shell:not(.ja-custom) .emby-tabs-slider{display:flex;gap:4px;padding:6px 0}
+body.ja-shell:not(.ja-custom) .emby-tab-button{border-radius:6px;padding:6px 12px;opacity:1}
+body.ja-shell:not(.ja-custom) .emby-tab-button-active{background:var(--ja-raised);color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .emby-tab-button-active::after,body.ja-shell:not(.ja-custom) .emby-tabs-slider .emby-tab-button-active:after{display:none}
+body.ja-shell:not(.ja-custom) .pluginConfigurationPage table,body.ja-shell:not(.ja-custom) .pluginConfigurationPage td,body.ja-shell:not(.ja-custom) .pluginConfigurationPage th{border-color:var(--ja-border);color:var(--ja-text)}

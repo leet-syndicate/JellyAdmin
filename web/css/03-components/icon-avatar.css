@@ -1,0 +1,8 @@
+.ja-icon{display:block;flex:none}
+button.ja-avatar{font:inherit;color:inherit;background-color:transparent;cursor:pointer;text-align:left}
+button.ja-avatar{border:0;padding:0;justify-content:center;background:var(--ja-strong)}
+.ja-avatar{width:28px;height:28px;border-radius:50%;background:var(--ja-strong);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex:none}
+.ja-avatar{overflow:hidden}
+.ja-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.ja-mono-icon{filter:invert(1);opacity:.85}
+.ja-avatar.big{width:32px;height:32px}

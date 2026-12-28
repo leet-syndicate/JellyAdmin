@@ -1,0 +1,18 @@
+.ja-sect{border:1px solid var(--ja-border);border-radius:10px;background:var(--ja-bg);margin-bottom:16px;overflow:hidden}
+.ja-sect-h{display:flex;align-items:center;gap:10px;min-height:48px;box-sizing:border-box;padding:0 16px;border-bottom:1px solid var(--ja-border)}
+.ja-sect-h b{font-size:13px;font-weight:500}
+.ja-sect-h small{font-size:11px;color:var(--ja-muted);margin-left:6px}
+.ja-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:54px;box-sizing:border-box;padding:8px 16px;border-top:1px solid var(--ja-border)}
+.ja-sect-h+.ja-row,.ja-row:first-child{border-top:0}
+.ja-row-l{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ja-row-l b{font-size:12px;font-weight:500}
+.ja-row-l small{font-size:11px;color:var(--ja-muted)}
+.ja-row-r{display:flex;align-items:center;gap:8px;flex:none}
+
+@media (max-width:800px){
+  /* rows: wide controls drop under their label */
+  .ja-row{flex-wrap:wrap}
+  .ja-row-l{flex:1 1 150px}
+  .ja-row-r{flex-wrap:wrap;max-width:100%}
+  .ja-sect{overflow-x:auto}
+}

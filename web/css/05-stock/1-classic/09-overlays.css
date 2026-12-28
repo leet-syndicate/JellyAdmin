@@ -1,0 +1,7 @@
+/* chips, alerts, dialogs, menus */
+body.ja-shell:not(.ja-custom) .MuiChip-root{background:transparent;border:1px solid var(--ja-border);color:var(--ja-text2);font:500 10px var(--ja-font);border-radius:11px}
+body.ja-shell:not(.ja-custom) .MuiAlert-root{background:var(--ja-raised);color:var(--ja-text);border:1px solid var(--ja-border)}
+body.ja-shell .MuiMenu-paper,body.ja-shell .MuiPopover-paper,body.ja-shell .MuiAutocomplete-paper{background:var(--ja-raised)!important;border:1px solid var(--ja-strong);color:var(--ja-text);font-family:var(--ja-font)}
+body.ja-shell .MuiMenuItem-root{font:12px var(--ja-font)}
+body.ja-shell .dialogContainer,body.ja-shell .dialogBackdrop{font-family:var(--ja-font)}
+body.ja-shell .dialog{background:var(--ja-bg)!important;border:1px solid var(--ja-strong);border-radius:10px;color:var(--ja-text)}

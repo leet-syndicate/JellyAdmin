@@ -1,0 +1,6 @@
+.ja-btn{display:inline-flex;align-items:center;gap:6px;height:32px;box-sizing:border-box;padding:0 12px;border-radius:6px;border:1px solid var(--ja-strong);background:transparent;color:var(--ja-text);font:inherit;font-size:12px;font-weight:500;cursor:pointer}
+.ja-btn:hover{background:var(--ja-raised)}
+.ja-btn.primary{background:var(--ja-text);color:#000;border-color:var(--ja-text)}
+.ja-btn.primary:hover{background:#d4d4d4}
+.ja-btn.danger{color:var(--ja-danger);border-color:var(--ja-danger)}
+.ja-btn[disabled]{opacity:.5;pointer-events:none}

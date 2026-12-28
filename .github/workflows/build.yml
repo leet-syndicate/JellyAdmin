@@ -1,0 +1,85 @@
+name: build
+
+# Every push and pull request is compiled. Pushing a tag like v0.5.0.0 also publishes a release and updates manifest.json.
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+      - name: Check JavaScript syntax
+        run: for f in web/core.js web/pages/*.js harness/server.js; do node --check "$f"; done
+      - name: Build
+        run: |
+          version=()
+          if [[ $GITHUB_REF == refs/tags/v* ]]; then
+            v=${GITHUB_REF_NAME#v}
+            [[ $v =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Tag must look like v1.2.3.4"; exit 1; }
+            version=(-p:AssemblyVersion="$v" -p:FileVersion="$v")
+          fi
+          dotnet build JellyAdmin.csproj -c Release -o out "${version[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JellyAdmin
+          path: out/JellyAdmin.dll
+          if-no-files-found: error
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: JellyAdmin
+          path: out
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          zip="JellyAdmin_${GITHUB_REF_NAME#v}.zip"
+          zip -j "$zip" out/JellyAdmin.dll
+          gh release create "$GITHUB_REF_NAME" "$zip" --title "$GITHUB_REF_NAME" --notes "$(head -n1 <<<"$MESSAGE")"
+      - name: Add the version to manifest.json
+        env:
+          MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - <<'EOF'
+          import datetime, hashlib, json, os
+          tag, repo = os.environ['GITHUB_REF_NAME'], os.environ['GITHUB_REPOSITORY']
+          name = f'JellyAdmin_{tag[1:]}.zip'
+          with open('manifest.json', encoding='utf-8') as f:
+              manifest = json.load(f)
+          manifest[0]['versions'].insert(0, {
+              'version': tag[1:],
+              'changelog': os.environ['MESSAGE'].split('\n')[0],
+              'targetAbi': '10.11.0.0',
+              'sourceUrl': f'https://github.com/{repo}/releases/download/{tag}/{name}',
+              'checksum': hashlib.md5(open(name, 'rb').read()).hexdigest(),
+              'timestamp': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+          })
+          with open('manifest.json', 'w', encoding='utf-8') as f:
+              json.dump(manifest, f, indent=2, ensure_ascii=False)
+              f.write('\n')
+          EOF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Release $GITHUB_REF_NAME" manifest.json
+          git push

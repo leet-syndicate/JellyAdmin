@@ -1,0 +1,11 @@
+.adm-stats{display:flex;border:1px solid #1f1f1f;border-radius:8px;overflow:hidden;width:100%}
+.adm-stat{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;padding:16px 20px;box-sizing:border-box;border-left:1px solid #1f1f1f}
+.adm-stat:first-child{border-left:0}
+.adm-stat-top{display:flex;align-items:center;justify-content:space-between;font-size:11px;line-height:16px;color:#a1a1a1}
+.adm-stat-v{font-weight:700;font-size:24px;line-height:35px;letter-spacing:-.48px;color:#fafafa}
+.adm-stat-s{font-size:11px;line-height:16px;color:#8f8f8f}
+
+@media (max-width:800px){
+  .adm-stats{flex-wrap:wrap}
+  .adm-stat{flex:1 1 40%;padding:12px 10px;border-left:0}
+}

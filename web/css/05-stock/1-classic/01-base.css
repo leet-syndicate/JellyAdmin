@@ -1,0 +1,8 @@
+/* Dark Figma styling for stock Jellyfin admin pages that have no custom page (user profile, library editor, plugin config pages...).
+   Covers both MUI components and the classic emby-* elements. Only active inside the new shell. */
+body.ja-shell:not(.ja-custom){--ja-bg:#000;--ja-raised:#0d0d0d;--ja-border:#1f1f1f;--ja-strong:#2e2e2e;--ja-text:#fafafa;--ja-text2:#a1a1a1;--ja-muted:#8f8f8f}
+body.ja-shell:not(.ja-custom) .content-primary,body.ja-shell:not(.ja-custom) .page,body.ja-shell:not(.ja-custom) .mainAnimatedPage,body.ja-shell:not(.ja-custom) .padded-left,body.ja-shell:not(.ja-custom) .padded-right{background:transparent!important;color:var(--ja-text);font-family:var(--ja-font)}
+body.ja-shell:not(.ja-custom) .content-primary,body.ja-shell:not(.ja-custom) .padded-left{max-width:1100px}
+body.ja-shell:not(.ja-custom) .padded-left{padding-left:48px!important}
+body.ja-shell:not(.ja-custom) .padded-right{padding-right:48px!important}
+body.ja-shell:not(.ja-custom) .content-primary{padding:24px 48px 64px;box-sizing:border-box}

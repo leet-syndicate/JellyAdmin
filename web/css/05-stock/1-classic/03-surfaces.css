@@ -1,0 +1,8 @@
+/* surfaces */
+body.ja-shell:not(.ja-custom) .MuiPaper-root,body.ja-shell:not(.ja-custom) .MuiCard-root,body.ja-shell:not(.ja-custom) .cardBox,body.ja-shell:not(.ja-custom) .paperList,body.ja-shell:not(.ja-custom) .detailSection,body.ja-shell:not(.ja-custom) .MuiDialog-paper,body.ja-shell:not(.ja-custom) .dialog,body.ja-shell:not(.ja-custom) .formDialogContent{background:var(--ja-bg)!important;background-image:none!important;border:1px solid var(--ja-border);border-radius:10px;box-shadow:none!important;color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .paperList{padding:0}
+body.ja-shell:not(.ja-custom) .listItem,body.ja-shell:not(.ja-custom) .MuiListItem-root,body.ja-shell:not(.ja-custom) .MuiListItemButton-root{border-bottom:1px solid var(--ja-border);color:var(--ja-text);border-radius:0}
+body.ja-shell:not(.ja-custom) .listItem:last-child{border-bottom:0}
+body.ja-shell:not(.ja-custom) .listItem:hover,body.ja-shell:not(.ja-custom) .MuiListItemButton-root:hover{background:var(--ja-raised)}
+body.ja-shell:not(.ja-custom) .listItemBodyText{color:var(--ja-text);font-size:12px}
+body.ja-shell:not(.ja-custom) .MuiDivider-root,body.ja-shell:not(.ja-custom) hr{border-color:var(--ja-border)}

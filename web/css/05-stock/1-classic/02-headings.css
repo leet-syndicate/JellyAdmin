@@ -1,0 +1,7 @@
+/* headings and text */
+body.ja-shell:not(.ja-custom) h1,body.ja-shell:not(.ja-custom) h2,body.ja-shell:not(.ja-custom) h3,body.ja-shell:not(.ja-custom) .MuiTypography-h1,body.ja-shell:not(.ja-custom) .MuiTypography-h2,body.ja-shell:not(.ja-custom) .MuiTypography-h3,body.ja-shell:not(.ja-custom) .MuiTypography-h4,body.ja-shell:not(.ja-custom) .sectionTitle{font-family:var(--ja-font);color:var(--ja-text);font-weight:700;letter-spacing:-.02em}
+body.ja-shell:not(.ja-custom) h2,body.ja-shell:not(.ja-custom) .sectionTitle{font-size:20px;line-height:28px}
+body.ja-shell:not(.ja-custom) h3{font-size:14px}
+body.ja-shell:not(.ja-custom) .fieldDescription,body.ja-shell:not(.ja-custom) .MuiFormHelperText-root,body.ja-shell:not(.ja-custom) .listItemBodyText.secondary,body.ja-shell:not(.ja-custom) .secondary{color:var(--ja-muted)!important;font-size:11px;line-height:16px}
+body.ja-shell:not(.ja-custom) .MuiTypography-root,body.ja-shell:not(.ja-custom) p,body.ja-shell:not(.ja-custom) label,body.ja-shell:not(.ja-custom) .inputLabel,body.ja-shell:not(.ja-custom) .MuiFormLabel-root{font-family:var(--ja-font);color:var(--ja-text);font-size:12px}
+body.ja-shell:not(.ja-custom) a{color:var(--ja-text)}

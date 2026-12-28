@@ -1,0 +1,6 @@
+/* tab bar: same width as the form, white active pill (must come after the generic .localnav rule) */
+body.ja-shell:not(.ja-custom) .localnav{max-width:804px;display:flex;gap:4px;padding:4px}
+body.ja-shell:not(.ja-custom) .localnav a.emby-button{flex:1;text-align:center;border:0!important;border-radius:6px!important;height:32px;display:flex;align-items:center;justify-content:center}
+body.ja-shell:not(.ja-custom) .localnav a.emby-button.ui-btn-active{background:var(--ja-text)!important;color:#000!important}
+body.ja-shell:not(.ja-custom) .localnav{box-sizing:border-box}
+body.ja-shell:not(.ja-custom) .localnav a.emby-button{line-height:1;padding:0}

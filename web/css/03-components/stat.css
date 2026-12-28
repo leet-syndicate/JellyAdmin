@@ -1,0 +1,11 @@
+.ja-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.ja-stat{border:1px solid var(--ja-border);border-radius:10px;padding:16px}
+.ja-stat small{font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:var(--ja-muted)}
+.ja-stat b{display:block;font-size:24px;margin-top:6px}
+.ja-bar{height:6px;border-radius:3px;background:var(--ja-strong);overflow:hidden}
+.ja-bar>i{display:block;height:100%;background:var(--ja-text)}
+
+@media (max-width:800px){
+  /* stat strips: two per row */
+  .ja-stats{grid-template-columns:repeat(2,1fr)}
+}

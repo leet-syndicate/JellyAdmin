@@ -1,0 +1,5 @@
+/* plugin pages hard-code Jellyfin blue; swap it for the design's white accent */
+body.ja-shell{--theme-primary-color:#fafafa;--theme-accent-color:#fafafa;--primary-color:#fafafa;--accent-color:#fafafa;accent-color:#fafafa}
+body.ja-shell:not(.ja-custom) .tab-button.tab-active{color:var(--ja-text)!important;border-color:var(--ja-text)!important}
+body.ja-shell:not(.ja-custom) .save-button,body.ja-shell:not(.ja-custom) .skip-link:focus{background:#fafafa!important;color:#000!important;border-radius:6px}
+body.ja-shell:not(.ja-custom) input[type=checkbox],body.ja-shell:not(.ja-custom) input[type=radio],body.ja-shell:not(.ja-custom) input[type=range]{accent-color:#fafafa}

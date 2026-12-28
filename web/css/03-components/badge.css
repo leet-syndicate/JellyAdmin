@@ -1,0 +1,4 @@
+.ja-badge{display:inline-flex;align-items:center;height:22px;box-sizing:border-box;padding:0 8px;border-radius:11px;border:1px solid var(--ja-border);font-size:10px;font-weight:500;color:var(--ja-text2)}
+.ja-badge.ok{color:var(--ja-ok);border-color:#1f4d38}
+.ja-badge.info{color:var(--ja-info);border-color:#1f3b57}
+.ja-badge.danger{color:var(--ja-danger);border-color:#5a2427}

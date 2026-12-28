@@ -1,0 +1,23 @@
+/* Tokens and metrics from Figma file jyM75Jzra24aG35V7Xgiwx. Scoped to the admin dashboard (body.dashboardDocument). */
+body.dashboardDocument {
+  --ja-bg: #000000;
+  --ja-raised: #0d0d0d;
+  --ja-border: #1f1f1f;
+  --ja-border-strong: #2e2e2e;
+  --ja-text: #fafafa;
+  --ja-text-2: #a1a1a1;
+  --ja-muted: #8f8f8f;
+  --ja-success: #3dd68c;
+  --ja-danger: #ff6369;
+  --ja-info: #5eb1ff;
+  --ja-font: 'JetBrains Mono', ui-monospace, monospace;
+  background: var(--ja-bg);
+  color: var(--ja-text);
+  font-family: var(--ja-font);
+}
+body.dashboardDocument .MuiTypography-root,
+body.dashboardDocument .MuiButtonBase-root,
+body.dashboardDocument input,
+body.dashboardDocument select,
+body.dashboardDocument textarea,
+body.dashboardDocument button { font-family: var(--ja-font); }

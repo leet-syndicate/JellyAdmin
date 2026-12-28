@@ -1,0 +1,6 @@
+/* classic checkbox: dark box, white fill with a drawn tick when checked (the icon font glyphs are not drawn here) */
+body.ja-shell:not(.ja-custom) .checkboxOutline{border:1px solid var(--ja-strong)!important;background:var(--ja-raised)!important;border-radius:4px!important;box-shadow:none!important}
+body.ja-shell:not(.ja-custom) .checkboxOutline .checkboxIcon{display:none!important}
+body.ja-shell:not(.ja-custom) .emby-checkbox:checked~.checkboxOutline{background:var(--ja-text)!important;border-color:var(--ja-text)!important}
+body.ja-shell:not(.ja-custom) .emby-checkbox:checked~.checkboxOutline::after{content:'';position:absolute;left:50%;top:46%;width:5px;height:10px;margin:-6px 0 0 -3px;border:solid #000;border-width:0 2px 2px 0;transform:rotate(45deg)}
+body.ja-shell:not(.ja-custom) .checkboxOutline{position:absolute}

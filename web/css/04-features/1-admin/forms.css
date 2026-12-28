@@ -1,0 +1,17 @@
+.adm-task{display:flex;flex-direction:column;gap:10px;padding:12px 0;width:100%}
+.adm-task-top{display:flex;gap:10px;align-items:center;font-size:12px;line-height:17px;font-weight:500}
+.jx-in.adm-w240,.adm-w240{width:240px;flex:none}
+.jx-sel.adm-selw240,.jx-selw.adm-selw240{width:240px}
+.adm-selw240{width:240px}
+.adm-selw200{width:200px}
+.adm-selw190{width:190px}
+.adm-ta{width:320px;height:72px;box-sizing:border-box;padding:12px;border:1px solid #1f1f1f;border-radius:6px;background:transparent;color:#fafafa;font:400 12px/17px var(--ja-font);resize:none;outline:0;flex:none}
+.adm-ta:focus{border-color:#8f8f8f}
+.adm-code{width:100%;min-height:236px;box-sizing:border-box;padding:14px;border:1px solid #1f1f1f;border-radius:6px;background:transparent;color:#fafafa;font:400 11px/19px var(--ja-font);resize:vertical;outline:0;tab-size:2}
+.adm-code:focus{border-color:#8f8f8f}
+.adm-btn-d{color:#ff6369!important;border-color:#ff6369!important}
+
+@media (max-width:800px){
+  .adm-ta{max-width:100%}
+  .adm-ta{width:100%}
+}

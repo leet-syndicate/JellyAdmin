@@ -1,0 +1,15 @@
+/* Inputs */
+body.dashboardDocument .emby-input,
+body.dashboardDocument .emby-select-withcolor,
+body.dashboardDocument .emby-textarea,
+body.dashboardDocument .MuiInputBase-root {
+  background: var(--ja-raised);
+  color: var(--ja-text);
+  border: 1px solid var(--ja-border-strong);
+  border-radius: 6px;
+  font-size: 12px;
+}
+body.dashboardDocument .MuiOutlinedInput-notchedOutline { border: 0; }
+body.dashboardDocument .emby-input:focus,
+body.dashboardDocument .emby-textarea:focus,
+body.dashboardDocument .MuiInputBase-root.Mui-focused { border-color: var(--ja-text-2); outline: 0; box-shadow: none; }

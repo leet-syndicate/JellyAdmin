@@ -1,0 +1,13 @@
+.adm-th,.adm-tr{display:flex;gap:16px;align-items:center;width:100%}
+.adm-th{padding:10px 0;font-weight:500;font-size:10px;line-height:15px;letter-spacing:.6px;color:#8f8f8f;text-transform:uppercase}
+.adm-tr{padding:14px 0;font-size:11px;line-height:16px;color:#a1a1a1}
+.adm-tr.click{cursor:pointer}
+.adm-tr.click:hover{background:#0d0d0d}
+.adm-c{flex:none;min-width:0;display:flex;align-items:center;gap:10px}
+.adm-c.s{flex:1}
+.adm-c.w130{width:130px}
+.adm-c.w210{width:210px}
+.adm-c.w150{width:150px}
+.adm-c.w100{width:100px}
+.adm-c.w110{width:110px}
+.adm-c.w32{width:32px}

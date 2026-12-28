@@ -1,0 +1,15 @@
+.an-root{position:relative;width:1656px;height:1028px;font-family:var(--ja-font)}
+.an-root *{box-sizing:border-box}
+.an-root p{margin:0;position:absolute;white-space:nowrap;line-height:normal}
+
+@media (max-width:800px){
+  /* analytics: the fixed 1656px canvas reflows into a stack; a wide chart scrolls sideways */
+  .an-root{width:auto;height:auto;padding:16px 14px 40px}
+  .an-root>p,.an-root>div{position:static!important;left:auto!important}
+  .an-root>p{white-space:normal;margin-bottom:8px}
+  .an-root>.an-tools{position:relative!important;height:32px;margin-bottom:16px}
+  .an-root>.an-body{display:flex;flex-wrap:wrap;align-content:flex-start;gap:12px;width:auto!important;height:auto!important}
+  .an-body>.an-rule{display:none}
+  .an-body>.an-kpi{position:relative!important;left:auto!important;top:auto!important;width:calc(50% - 6px)!important;height:90px!important;overflow:hidden}
+  .an-body>.an-panel{position:relative!important;left:auto!important;top:auto!important;flex:none;max-width:100%;overflow-x:auto;overflow-y:hidden}
+}

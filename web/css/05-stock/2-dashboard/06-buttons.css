@@ -1,0 +1,22 @@
+/* Buttons: primary = light fill, others outlined */
+body.dashboardDocument .button-submit,
+body.dashboardDocument .MuiButton-contained {
+  background: var(--ja-text);
+  color: var(--ja-bg);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: none;
+  text-transform: none;
+}
+body.dashboardDocument .emby-button.raised:not(.button-submit),
+body.dashboardDocument .MuiButton-outlined {
+  background: transparent;
+  color: var(--ja-text);
+  border: 1px solid var(--ja-border-strong);
+  border-radius: 6px;
+  font-size: 12px;
+  text-transform: none;
+}
+body.dashboardDocument .button-delete,
+body.dashboardDocument .MuiButton-colorError { color: var(--ja-danger); border-color: var(--ja-danger); }

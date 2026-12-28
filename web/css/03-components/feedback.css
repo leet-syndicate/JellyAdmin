@@ -1,0 +1,5 @@
+.ja-empty{padding:32px;text-align:center;color:var(--ja-muted)}
+.ja-toast{position:fixed;bottom:24px;right:24px;z-index:3000;background:var(--ja-raised);border:1px solid var(--ja-strong);border-radius:8px;padding:10px 14px;font:12px var(--ja-font);color:var(--ja-text)}
+.ja-toast.error{border-color:var(--ja-danger);color:var(--ja-danger)}
+.ja-error{color:var(--ja-danger);padding:24px;white-space:pre-wrap}
+.ja-mono{font-family:var(--ja-font)}

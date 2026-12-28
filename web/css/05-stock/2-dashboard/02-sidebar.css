@@ -1,0 +1,40 @@
+/* Sidebar */
+body.dashboardDocument .MuiDrawer-paper {
+  background: var(--ja-bg);
+  background-image: none;
+  border-right: 1px solid var(--ja-border);
+  padding: 16px 12px;
+  width: 264px;
+  box-sizing: border-box;
+}
+body.dashboardDocument .MuiDrawer-paper .MuiList-root { padding: 0 0 14px; }
+body.dashboardDocument .MuiListSubheader-root {
+  background: transparent;
+  color: var(--ja-muted);
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 15px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 0 10px 3px;
+}
+body.dashboardDocument .MuiDrawer-paper .MuiListItemButton-root {
+  height: 30px;
+  min-height: 30px;
+  padding: 0 10px;
+  gap: 10px;
+  border-radius: 6px;
+  margin-bottom: 1px;
+  color: var(--ja-text-2);
+}
+body.dashboardDocument .MuiDrawer-paper .MuiListItemButton-root:hover { background: var(--ja-raised); }
+body.dashboardDocument .MuiDrawer-paper .MuiListItemButton-root.Mui-selected {
+  background: var(--ja-raised);
+  color: var(--ja-text);
+}
+body.dashboardDocument .MuiDrawer-paper .Mui-selected .MuiListItemText-primary { font-weight: 500; color: var(--ja-text); }
+body.dashboardDocument .MuiDrawer-paper .MuiListItemIcon-root { min-width: 0; color: inherit; }
+body.dashboardDocument .MuiDrawer-paper .MuiSvgIcon-root { width: 16px; height: 16px; }
+body.dashboardDocument .MuiDrawer-paper .MuiListItemText-root { margin: 0; }
+body.dashboardDocument .MuiDrawer-paper .MuiListItemText-primary { font-size: 12px; line-height: 17px; }
+body.dashboardDocument .MuiDrawer-paper .MuiDivider-root { display: none; }

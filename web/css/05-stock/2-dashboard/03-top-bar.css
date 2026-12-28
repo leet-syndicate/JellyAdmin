@@ -1,0 +1,12 @@
+/* Top bar */
+body.dashboardDocument .MuiAppBar-root {
+  background: var(--ja-bg);
+  background-image: none;
+  box-shadow: none;
+  border-bottom: 1px solid var(--ja-border);
+  color: var(--ja-text);
+}
+body.dashboardDocument .MuiToolbar-root { min-height: 52px; }
+body.dashboardDocument .MuiTab-root { font-size: 12px; text-transform: none; color: var(--ja-text-2); }
+body.dashboardDocument .MuiTab-root.Mui-selected { color: var(--ja-text); }
+body.dashboardDocument .MuiTabs-indicator { background: var(--ja-text); }

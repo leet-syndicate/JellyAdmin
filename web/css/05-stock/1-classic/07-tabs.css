@@ -1,0 +1,5 @@
+/* tabs */
+body.ja-shell:not(.ja-custom) .MuiTabs-root,body.ja-shell:not(.ja-custom) .emby-tabs-slider{border-bottom:1px solid var(--ja-border)}
+body.ja-shell:not(.ja-custom) .MuiTab-root,body.ja-shell:not(.ja-custom) .emby-tab-button{font:500 12px var(--ja-font)!important;text-transform:none;color:var(--ja-text2)}
+body.ja-shell:not(.ja-custom) .Mui-selected,body.ja-shell:not(.ja-custom) .emby-tab-button-active{color:var(--ja-text)!important}
+body.ja-shell:not(.ja-custom) .MuiTabs-indicator{background:var(--ja-text)}

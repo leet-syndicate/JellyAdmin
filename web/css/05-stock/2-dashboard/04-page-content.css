@@ -1,0 +1,18 @@
+/* Page content */
+body.dashboardDocument h1,
+body.dashboardDocument h2,
+body.dashboardDocument h3 { font-family: var(--ja-font); color: var(--ja-text); }
+body.dashboardDocument .MuiPaper-root,
+body.dashboardDocument .paperList {
+  background-color: var(--ja-bg);
+  background-image: none;
+  border: 1px solid var(--ja-border);
+  border-radius: 6px;
+  box-shadow: none;
+}
+body.dashboardDocument .MuiAppBar-root.MuiPaper-root,
+body.dashboardDocument .MuiDrawer-paper.MuiPaper-root { border-radius: 0; }
+body.dashboardDocument .MuiDivider-root,
+body.dashboardDocument hr { border-color: var(--ja-border); }
+body.dashboardDocument .fieldDescription,
+body.dashboardDocument .MuiTypography-caption { color: var(--ja-muted); font-size: 11px; }

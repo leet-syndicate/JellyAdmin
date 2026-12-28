@@ -1,0 +1,5 @@
+/* user sub-page tab bar (Profile / Access / Parental control / Password) */
+body.ja-shell:not(.ja-custom) .ui-btn-active,body.ja-shell:not(.ja-custom) a.emby-button.ui-btn-active{background:var(--ja-text)!important;color:#000!important;border-radius:6px}
+body.ja-shell:not(.ja-custom) .localnav,body.ja-shell:not(.ja-custom) .ui-controlgroup{background:var(--ja-raised);border:1px solid var(--ja-border);border-radius:8px;overflow:hidden}
+body.ja-shell:not(.ja-custom) .localnav a.emby-button{color:var(--ja-text2)!important;background:transparent!important}
+body.ja-shell:not(.ja-custom) .emby-checkbox:checked~.checkboxIcon,body.ja-shell:not(.ja-custom) .emby-checkbox:checked+span+.checkboxIcon{background:var(--ja-text)!important;color:#000!important;border-color:var(--ja-text)!important}

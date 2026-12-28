@@ -1,0 +1,6 @@
+/* buttons */
+body.ja-shell:not(.ja-custom) .emby-button.raised,body.ja-shell:not(.ja-custom) button.raised,body.ja-shell:not(.ja-custom) .MuiButton-outlined,body.ja-shell:not(.ja-custom) .MuiButton-text{background:transparent!important;color:var(--ja-text)!important;border:1px solid var(--ja-strong)!important;border-radius:6px!important;font:500 12px var(--ja-font)!important;text-transform:none!important;box-shadow:none!important;height:32px;padding:0 12px}
+body.ja-shell:not(.ja-custom) .button-submit,body.ja-shell:not(.ja-custom) .MuiButton-contained,body.ja-shell:not(.ja-custom) .raised.button-submit{background:var(--ja-text)!important;color:#000!important;border-color:var(--ja-text)!important;border-radius:6px!important;font:500 12px var(--ja-font)!important;text-transform:none!important;box-shadow:none!important}
+body.ja-shell:not(.ja-custom) .button-destructive,body.ja-shell:not(.ja-custom) .MuiButton-colorError{color:var(--ja-danger)!important;border-color:var(--ja-danger)!important}
+body.ja-shell:not(.ja-custom) .emby-button.raised:hover,body.ja-shell:not(.ja-custom) .MuiButton-outlined:hover{background:var(--ja-raised)!important}
+body.ja-shell:not(.ja-custom) .paper-icon-button-light,body.ja-shell:not(.ja-custom) .MuiIconButton-root{color:var(--ja-text2)}

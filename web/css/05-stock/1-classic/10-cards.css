@@ -1,0 +1,6 @@
+/* user avatars / cards on stock pages */
+body.ja-shell:not(.ja-custom) .cardImageContainer,body.ja-shell:not(.ja-custom) .cardContent{background:var(--ja-raised)}
+body.ja-shell:not(.ja-custom) .cardText{color:var(--ja-text);font-size:12px}
+body.ja-shell:not(.ja-custom) .cardText-secondary{color:var(--ja-muted);font-size:11px}
+body.ja-shell:not(.ja-custom) ::-webkit-scrollbar{width:8px;height:8px}
+body.ja-shell:not(.ja-custom) ::-webkit-scrollbar-thumb{background:var(--ja-strong);border-radius:4px}

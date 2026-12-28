@@ -1,0 +1,8 @@
+.ja-input,.ja-select,.ja-textarea{height:32px;box-sizing:border-box;min-width:200px;background:var(--ja-raised);border:1px solid var(--ja-border);border-radius:6px;color:var(--ja-text);font:inherit;font-size:12px;padding:0 10px;outline:0}
+.ja-textarea{height:auto;padding:8px 10px;min-height:80px}
+.ja-input:focus,.ja-select:focus,.ja-textarea:focus{border-color:var(--ja-muted)}
+
+@media (max-width:800px){
+  .ja-input,.ja-select,.ja-textarea{min-width:0}
+  .ja-page input,.ja-page select,.ja-page textarea{max-width:100%}
+}

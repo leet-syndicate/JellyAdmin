@@ -1,0 +1,19 @@
+#ja-root{display:none}
+body.ja-shell{background:var(--ja-bg)!important;font-family:var(--ja-font)}
+body.ja-shell #ja-root{display:flex;position:fixed;inset:0;z-index:1200;pointer-events:none;font-family:var(--ja-font);color:var(--ja-text);font-size:12px}
+/* hide stock chrome, offset stock content */
+body.ja-shell .MuiDrawer-root,body.ja-shell .MuiAppBar-root,body.ja-shell .MuiDrawer-docked{display:none!important}
+body.ja-shell .skinHeader,body.ja-shell .mainDrawer,body.ja-shell .mainDrawer-scrollContainer{display:none!important}
+/* stock content lives in a fixed scroll area right of the sidebar and below the topbar */
+body.ja-shell main.MuiBox-root{position:fixed!important;inset:52px 0 0 264px!important;margin:0!important;padding:0!important;width:auto!important;height:auto!important;overflow:auto}
+body.ja-shell .mainAnimatedPages,body.ja-shell .skinBody{margin:0!important;padding:0!important;height:auto!important;position:static!important}
+body.ja-shell .mainAnimatedPage{position:relative!important;inset:auto!important;width:auto!important;min-height:100%;background:transparent!important}
+body.ja-shell .backdropContainer,body.ja-shell .backgroundContainer{display:none!important}
+.ja-col{flex:1;min-width:0;display:flex;flex-direction:column;position:relative}
+.ja-content{flex:1;overflow:auto;background:var(--ja-bg);display:none}
+body.ja-custom .ja-content{display:block;pointer-events:auto}
+
+@media (max-width:800px){
+  /* sidebar becomes a drawer */
+  body.ja-shell main.MuiBox-root{inset:52px 0 0 0!important}
+}

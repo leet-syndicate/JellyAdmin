@@ -1,0 +1,23 @@
+.ls-tbl{display:flex;flex-direction:column;width:100%}
+.ls-th,.ls-tr{display:flex;align-items:center;gap:12px;box-sizing:border-box}
+.ls-th{height:40px;border-bottom:1px solid #1f1f1f;font-size:10px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:#8f8f8f}
+.ls-tr{min-height:64px;border-bottom:1px solid #1f1f1f;font-size:11px;color:#a1a1a1}
+.ls-tr:last-child{border-bottom:0}
+.ls-c{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ls-who{display:flex;gap:12px;align-items:center}
+.ls-who b{display:block;font-size:12px;font-weight:700;color:#fafafa}
+.ls-who small{display:block;font-size:10px;color:#8f8f8f}
+.ls-ib{width:32px;height:32px;border:1px solid #1f1f1f;border-radius:6px;display:flex;align-items:center;justify-content:center;flex:none}
+.ls-more{margin-left:auto;background:none;border:0;cursor:pointer;color:#8f8f8f;padding:4px}
+.ls-bar{height:3px;background:#1f1f1f;border-radius:2px;overflow:hidden}
+.ls-bar i{display:block;height:100%;background:#fafafa}
+.ls-av{width:32px;height:32px;border:1px solid #1f1f1f;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;overflow:hidden;flex:none;color:#fafafa}
+.ls-av img{width:100%;height:100%;object-fit:cover}
+.ls-ib.sm{width:24px;height:24px;border-radius:5px}
+.ls-tr>.ls-c:last-child{overflow:visible}
+
+@media (max-width:800px){
+  /* tables scroll sideways inside their box */
+  .ls-tbl{overflow-x:auto}
+  .ls-th,.ls-tr{min-width:640px}
+}

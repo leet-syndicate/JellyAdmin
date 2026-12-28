@@ -1,0 +1,10 @@
+/* inputs */
+body.ja-shell:not(.ja-custom) .emby-input,body.ja-shell:not(.ja-custom) .emby-select,body.ja-shell:not(.ja-custom) .emby-textarea,body.ja-shell:not(.ja-custom) .MuiInputBase-root,body.ja-shell:not(.ja-custom) .MuiOutlinedInput-root,body.ja-shell:not(.ja-custom) input[type=text],body.ja-shell:not(.ja-custom) input[type=password],body.ja-shell:not(.ja-custom) input[type=number],body.ja-shell:not(.ja-custom) input[type=email],body.ja-shell:not(.ja-custom) select,body.ja-shell:not(.ja-custom) textarea{background:var(--ja-raised)!important;color:var(--ja-text)!important;border:1px solid var(--ja-border)!important;border-radius:6px!important;font:12px var(--ja-font)!important;box-shadow:none!important}
+body.ja-shell:not(.ja-custom) .MuiOutlinedInput-notchedOutline{border:0!important}
+body.ja-shell:not(.ja-custom) .MuiInputBase-input{color:var(--ja-text);font:12px var(--ja-font)}
+body.ja-shell:not(.ja-custom) .MuiInputBase-root input,body.ja-shell:not(.ja-custom) .MuiInputBase-root textarea{border:0!important;background:transparent!important}
+body.ja-shell:not(.ja-custom) .emby-input:focus,body.ja-shell:not(.ja-custom) .emby-select:focus,body.ja-shell:not(.ja-custom) .emby-textarea:focus,body.ja-shell:not(.ja-custom) .Mui-focused{border-color:var(--ja-muted)!important}
+body.ja-shell:not(.ja-custom) .emby-input,body.ja-shell:not(.ja-custom) .emby-select{height:34px;padding:0 12px}
+body.ja-shell:not(.ja-custom) .emby-select option,body.ja-shell:not(.ja-custom) select option{background:var(--ja-raised);color:var(--ja-text)}
+body.ja-shell:not(.ja-custom) .inputContainer,body.ja-shell:not(.ja-custom) .selectContainer,body.ja-shell:not(.ja-custom) .checkboxContainer{margin-bottom:16px}
+body.ja-shell:not(.ja-custom) .emby-input-selectionbar,body.ja-shell:not(.ja-custom) .selectArrowContainer,body.ja-shell:not(.ja-custom) .selectLabel,body.ja-shell:not(.ja-custom) .inputLabel{color:var(--ja-text2)!important;font-size:11px}

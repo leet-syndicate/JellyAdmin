@@ -1,0 +1,28 @@
+body.ja-shell .ja-side{pointer-events:auto}
+.ja-side{width:264px;flex:none;height:100%;box-sizing:border-box;background:var(--ja-bg);border-right:1px solid var(--ja-border);padding:12px;display:flex;flex-direction:column;gap:4px;overflow-y:auto}
+.ja-brand{cursor:pointer;display:flex;align-items:center;gap:10px;height:48px;padding:0 4px}
+.ja-bname{font-size:13px;font-weight:700;line-height:16px}
+.ja-ver{font-size:10px;color:var(--ja-muted);line-height:12px}
+.ja-sec{display:flex;flex-direction:column;gap:1px;margin-top:9px}
+.ja-navlist>.ja-sec:first-child{margin-top:4px}
+.ja-sec-label{font-size:10px;font-weight:500;letter-spacing:.8px;text-transform:uppercase;color:var(--ja-muted);padding:5px 10px}
+.ja-nav{display:flex;align-items:center;gap:10px;height:30px;box-sizing:border-box;padding:0 10px;border-radius:6px;color:var(--ja-text2);font-size:12px;text-decoration:none;cursor:pointer}
+.ja-nav:hover{background:var(--ja-raised);color:var(--ja-text)}
+.ja-nav.active{background:var(--ja-raised);color:var(--ja-text);font-weight:500}
+.ja-nav.ja-sub{margin-left:26px;height:28px}
+.ja-sp,.ja-grow{flex:1;font-style:normal}
+.ja-pver{font-size:10px;color:var(--ja-muted);padding:0 4px;margin-top:12px}
+.ja-pver+.ja-user{margin-top:6px}
+.ja-user{display:flex;align-items:center;gap:10px;border:1px solid var(--ja-border);border-radius:8px;padding:8px;margin-top:12px}
+button.ja-user{font:inherit;color:inherit;background-color:transparent;cursor:pointer;text-align:left}
+button.ja-user:hover{background:var(--ja-raised)}
+.ja-uname{font-size:12px;font-weight:500}
+.ja-urole{font-size:10px;color:var(--ja-muted)}
+.ja-scrim{display:none}
+
+@media (max-width:800px){
+  body.ja-shell .ja-side{position:fixed;top:0;bottom:0;left:0;z-index:20;width:min(280px,85vw);visibility:hidden;transform:translateX(-100%);transition:transform .2s,visibility .2s}
+  body.ja-shell .ja-open .ja-side{visibility:visible;transform:none}
+  body.ja-shell .ja-open .ja-scrim{display:block;position:fixed;inset:0;z-index:10;border:0;background:rgba(0,0,0,.7);pointer-events:auto}
+  .ja-nav,.ja-nav.ja-sub{height:40px;flex:none}
+}
