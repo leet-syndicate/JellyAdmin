@@ -10,7 +10,7 @@
     "versions": [
       {
         "version": "0.5.0.0",
-        "changelog": "JellyAdmin",
+        "changelog": "Phone layout, account menu in the sidebar and top bar, correct browser tab title on Analytics, thinner Dashboard icon.",
         "targetAbi": "10.11.0.0",
         "sourceUrl": "https://github.com/leet-syndicate/JellyAdmin/releases/download/v0.5.0.0/JellyAdmin_0.5.0.0.zip",
         "checksum": "a395068f4cc17b9b686eafd7f0a7860f",
