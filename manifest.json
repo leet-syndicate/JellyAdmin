@@ -9,6 +9,14 @@
     "imageUrl": "",
     "versions": [
       {
+        "version": "0.5.0.1",
+        "changelog": "Fix icons and styles staying broken after an update: new asset URLs per build, uncached 404s, one retry.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/leet-syndicate/JellyAdmin/releases/download/v0.5.0.1/JellyAdmin_0.5.0.1.zip",
+        "checksum": "78d0c9dc56b588a548e6d443c216db11",
+        "timestamp": "2027-01-01T15:14:05Z"
+      },
+      {
         "version": "0.5.0.0",
         "changelog": "Phone layout, account menu in the sidebar and top bar, correct browser tab title on Analytics, thinner Dashboard icon.",
         "targetAbi": "10.11.0.0",
