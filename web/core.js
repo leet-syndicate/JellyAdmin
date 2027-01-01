@@ -2,6 +2,7 @@
 (function () {
   if (window.JA) return;
   const BASE = '/JellyAdmin/';
+  const VERSION = document.currentScript ? new URL(document.currentScript.src).search : ''; // ?v=<build>, set by CssMiddleware
 
   // ---- helpers -------------------------------------------------------------
   function h(tag, attrs, ...kids) {
@@ -20,7 +21,13 @@
     }
     return el;
   }
-  const icon = (name, size) => h('img', { class: 'ja-icon', src: BASE + 'icons/' + name + '.svg', alt: '', width: size, height: size });
+  function icon(name, size) {
+    const url = BASE + 'icons/' + name + '.svg' + VERSION;
+    const img = h('img', { class: 'ja-icon', src: url, alt: '', width: size, height: size });
+    // One retry under a URL no cache has seen, in case a failed response got cached.
+    img.addEventListener('error', () => { img.src = url + (VERSION ? '&' : '?') + 'retry=' + Date.now(); }, { once: true });
+    return img;
+  }
 
   // Browser logos come from the alrra/browser-logos repo via jsDelivr (pinned), not embedded.
   const BROWSERS = [['edg|edge', 'edge'], ['opr|opera', 'opera'], ['brave', 'brave'], ['vivaldi', 'vivaldi'], ['samsung', 'samsung-internet'],

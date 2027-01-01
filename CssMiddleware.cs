@@ -12,6 +12,8 @@ public class CssMiddleware
     // MSBuild writes RecursiveDir with backslashes on Windows, so key by the slash-normalised name.
     private static readonly Dictionary<string, string> Resources =
         Asm.GetManifestResourceNames().ToDictionary(n => n.Replace('\\', '/'), n => n, StringComparer.OrdinalIgnoreCase);
+    // New on every build, so a URL cached (even as a 404) under an older DLL is never asked for again.
+    private static readonly string Build = Asm.ManifestModule.ModuleVersionId.ToString("N");
     private static readonly Lazy<string> Tags = new(BuildTags);
     private readonly RequestDelegate _next;
 
@@ -24,11 +26,11 @@ public class CssMiddleware
         var names = Resources.Keys.Where(n => n.StartsWith("web/", StringComparison.OrdinalIgnoreCase)).OrderBy(n => n, StringComparer.Ordinal).ToList();
         var sb = new StringBuilder();
         foreach (var n in names.Where(n => n.StartsWith("web/css/") && n.EndsWith(".css")))
-            sb.Append($"<link rel=\"stylesheet\" href=\"{Prefix}{n[4..]}\">");
+            sb.Append($"<link rel=\"stylesheet\" href=\"{Prefix}{n[4..]}?v={Build}\" onerror=\"this.onerror=null;this.href+='&retry='+Date.now()\">");
         foreach (var n in names.Where(n => n == "web/core.js"))
-            sb.Append($"<script src=\"{Prefix}{n[4..]}\"></script>");
+            sb.Append($"<script src=\"{Prefix}{n[4..]}?v={Build}\"></script>");
         foreach (var n in names.Where(n => n.StartsWith("web/pages/") && n.EndsWith(".js")))
-            sb.Append($"<script src=\"{Prefix}{n[4..]}\"></script>");
+            sb.Append($"<script src=\"{Prefix}{n[4..]}?v={Build}\"></script>");
         return sb + "</head>";
     }
 
@@ -47,10 +49,10 @@ public class CssMiddleware
         var path = ctx.Request.Path.Value ?? "";
         var enabled = Plugin.Instance?.Configuration.Enabled ?? false;
 
-        if (enabled && path.StartsWith(Prefix, StringComparison.OrdinalIgnoreCase))
+        if (path.StartsWith(Prefix, StringComparison.OrdinalIgnoreCase))
         {
             var name = "web/" + path[Prefix.Length..];
-            if (Resources.TryGetValue(name, out var match))
+            if (enabled && Resources.TryGetValue(name, out var match))
             {
                 using var s = Asm.GetManifestResourceStream(match)!;
                 ctx.Response.ContentType = ContentType(name);
@@ -58,6 +60,10 @@ public class CssMiddleware
                 await s.CopyToAsync(ctx.Response.Body);
                 return;
             }
+            // Without this, proxies such as Cloudflare cache the 404 for hours and it outlives the problem.
+            ctx.Response.StatusCode = StatusCodes.Status404NotFound;
+            ctx.Response.Headers.CacheControl = "no-store";
+            return;
         }
 
         if (!enabled
